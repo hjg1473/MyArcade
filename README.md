@@ -81,6 +81,17 @@ ZIP 파일을 `public/downloads/`에 넣고 다음처럼 등록합니다.
 
 ## GitHub Pages 배포
 
+지금 주소는 `https://hjg1473.github.io/` 입니다 (2026-12-17 `/MyArcade/` 에서 옮김). 원본은 이 저장소, 올라가는 결과물은 `hjg1473/hjg1473.github.io` 저장소의 `main` 입니다.
+
+1. `npm run build` (base 는 기본값 `/`)
+2. `dist/` 안의 파일을 `hjg1473.github.io` 저장소에 통째로 덮어쓰고 push
+
+- `public/app-ads.txt`: 애드몹 광고 확인 파일. 사이트 첫 주소에 꼭 있어야 하므로 지우지 마세요.
+- `public/drill-hero/`: 드릴 히어로 소개 페이지 (`/drill-hero/`, App Store Marketing URL).
+- 이 저장소의 `gh-pages` 브랜치는 예전 주소를 새 주소로 넘기는 용도입니다.
+
+아래는 GitHub Actions 로 저장소 이름 주소에 올릴 때의 방법입니다.
+
 1. 저장소의 기본 브랜치를 `main`으로 설정하고 GitHub에 push합니다.
 2. **Settings → Pages → Source**에서 **GitHub Actions**를 선택합니다.
 3. `.github/workflows/deploy.yml`이 빌드하고 Pages에 자동 배포합니다.
